@@ -1,0 +1,76 @@
+<html>
+<head>
+<title>Храмы Москвы Адрианы и Натальи в Бабушкине</title>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+
+
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-22846899-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+</noindex>
+
+</head>
+
+<body bgcolor="#CCFFFF">
+<!--Rating@Mail.ru COUNTER--><script language="JavaScript" type="text/javascript"><!--
+d=document;var a='';a+=';r='+escape(d.referrer)
+js=10//--></script><script language="JavaScript1.1" type="text/javascript"><!--
+a+=';j='+navigator.javaEnabled()
+js=11//--></script><script language="JavaScript1.2" type="text/javascript"><!--
+s=screen;a+=';s='+s.width+'*'+s.height
+a+=';d='+(s.colorDepth?s.colorDepth:s.pixelDepth)
+js=12//--></script><script language="JavaScript1.3" type="text/javascript"><!--
+js=13//--></script><script language="JavaScript" type="text/javascript"><!--
+d.write('<img src="http://top.list.ru/counter'+
+'?id=697212;js='+js+a+';rand='+Math.random()+
+'" height=1 width=1/>')
+if(11<js)d.write('<'+'!-- ')//--></script><noscript><img
+src="http://top.list.ru/counter?js=na;id=697212"
+height=1 width=1 alt=""/></noscript><script language="JavaScript" type="text/javascript"><!--
+if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
+<h3>Дерябин Юрий Степанович</h3>
+<p><img src="derabin_yu.s.jpg" width="200" height="314"></p>
+<p>&nbsp;</p>
+<p>Чрезвычайный и Полномочный Посол Российской Федерации,</p>
+<p>Руководитель Центра Северной Европы Института Европы РАН</p>
+<p>&nbsp;</p>
+<p>Родился 3 января 1932 г. в с.Карачелка, Шумихинского района, Курганской области. 
+  В 1954 г. окончил Московский государственный институт международных отношений 
+  МИД СССР по специальности юрист-специалист по международному и государственному 
+  праву. В 1954 - 1996 гг. был на дипломатической службе, в т.ч. в качестве заместителя 
+  министра иностранных дел и посла России в Финляндии, занимался вопросами отношений 
+  со странами Северной Европы, проблемами безопасности и сотрудничества в Европе. 
+  В 1996 - 1998 гг. работал заместителем Секретаря Совета Безопасности РФ по международным 
+  вопросам. Имеет ранг Действительного Государственного Советника РФ 1 класса. 
+  Награжден российскими и иностранными орденами. Член Консультативного Совета 
+  международного Фонда балтийского развития ( Копенгаген). Написал 10 книг по 
+  проблематике Северной Европы и вопросам европейской безопасности, в том числе 
+  изданных за рубежом ( под псевдонимом “Юрий Комиссаров”), а также более 300 
+  статей. В Институте Европы РАН с 1999 г. </p>
+<p><a href="../deryabino.htm">вернуться в начало</a></p>
+<p><!--begin of Top100--> <a href="http://top100.rambler.ru/top100/"><img
+src="http://counter.rambler.ru/top100.cnt?453996" alt="Rambler's Top100"
+width=81 height=63 border=0></a> <!--end of Top100 code--> <!--Rating@Mail.ru LOGO--><a target=_top
+href="http://top.mail.ru/jump?from=697212"><img
+src="http://top.list.ru/counter?id=697212;t=48;l=1"
+border=0 height=31 width=88
+alt="Рейтинг@Mail.ru"/></a><!--/LOGO--> </p>
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>
