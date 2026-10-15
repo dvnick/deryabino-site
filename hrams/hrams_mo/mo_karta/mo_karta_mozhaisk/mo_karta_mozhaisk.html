@@ -1,0 +1,33 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=koi8-r" />
+<title>mo_karta_mozhaisk</title>
+</head>
+<body bgcolor="#66cc99">
+<!--url's used in the movie-->
+<!--text used in the movie-->
+<!--
+<p align="center"><font face="Tahoma" size="16" color="#990000"><a href="http://www.deryabino.ru/"><i>Вернуться на главную страницу</i></a></font></p>
+<p align="left"><font face="Tahoma" size="16" color="#000000"><a href="http://www.deryabino.ru/hrams_mo/mo_mozhaisk/mo_mozhaisk_07.htm" target = "_blank"><i>Бородино</i></a></font></p>
+<p align="left"><font face="Tahoma" size="28" color="#000000"><a href="http://www.deryabino.ru/hrams_mo/mo_mozhaisk/mo_mozhaisk_04.htm" target = "_blank"><i>Можайск</i></a></font></p>
+<p align="left"><font face="Tahoma" size="16" color="#000000"><a href="http://www.deryabino.ru/hrams_mo/mo_mozhaisk/mo_mozhaisk_15.htm" target = "_blank"><i>Пушкино</i></a></font></p>
+<p align="left"><font face="Tahoma" size="16" color="#000000"><a href="http://www.deryabino.ru/hrams_mo/mo_mozhaisk/mo_mozhaisk_06.htm" target = "_blank"><i>Бол.Тесово</i></a></font></p>
+<p align="center"><font face="Tahoma" size="16" color="#000000"><a href="http://www.deryabino.ru/hrams_mo/mo_mozhaisk/mo_mozhaisk_29.htm" target = "_blank"><i>Старое Село</i></a></font></p>
+-->
+<object classid="clsid:d27cdb6e-ae6d-11cf-96b8-444553540000" codebase="http://download.macromedia.com/pub/shockwave/cabs/flash/swflash.cab#version=7,0,0,0" width="1024" height="768" id="mo_karta_mozhaisk" align="middle">
+<param name="allowScriptAccess" value="sameDomain" />
+<param name="movie" value="mo_karta_mozhaisk.swf" />
+<param name="quality" value="high" />
+<param name="bgcolor" value="#66cc99" />
+<embed src="mo_karta_mozhaisk.swf" quality="high" bgcolor="#66cc99" width="1024" height="768" name="mo_karta_mozhaisk" align="middle" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />
+</object>
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>
