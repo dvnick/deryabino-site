@@ -1,0 +1,24 @@
+<html>
+<head>
+<img src="Canon_80-200_130110-01.jpg">
+<img src="Canon_80-200_130110-02.jpg">
+<img src="Canon_80-200_130110-03.jpg">
+<img src="Canon_80-200_130110-04.jpg">
+<img src="Canon_80-200_130110-05.jpg">
+<img src="Canon_80-200_130110-06.jpg">
+<img src="Canon_80-200_130110-07.jpg">
+<img src="Canon_80-200_130110-08.jpg">
+<img src="Canon_80-200_130110-09.jpg">
+<img src="Canon_80-200_130110-10.jpg">
+<img src="Canon_80-200_130110-11.jpg">
+<img src="Canon_80-200_130110-12.jpg">
+<img src="Canon_80-200_130110-13.jpg">
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<html>
+<head>
+<img src="Canon_135-20_310310-01.jpg">
+<img src="Canon_135-20_310310-02.jpg">
+<img src="Canon_135-20_310310-03.jpg">
+<img src="Canon_135-20_310310-04.jpg">
+<img src="Canon_135-20_310310-05.jpg">
+<img src="Canon_135-20_310310-06.jpg">
+<img src="Canon_135-20_310310-07.jpg">
+<img src="Canon_135-20_310310-08.jpg">
+<img src="Canon_135-20_310310-09.jpg">
+<img src="Canon_135-20_310310-10.jpg">
+<img src="Canon_135-20_310310-11.jpg">
+<img src="Canon_135-20_310310-12.jpg">
+<img src="Canon_135-20_310310-13.jpg">
+<img src="Canon_135-20_310310-14.jpg">
+<img src="Canon_135-20_310310-15.jpg">
+<img src="Canon_135-20_310310-17.jpg">
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>
