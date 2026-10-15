@@ -1,0 +1,778 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> 
+
+<html>
+<head>
+
+
+<script type="text/javascript" src="/static/js/analytics.js"></script>
+<script type="text/javascript">archive_analytics.values.server_name="wwwb-app1.us.archive.org";archive_analytics.values.server_ms=161;</script>
+<link type="text/css" rel="stylesheet" href="/static/css/banner-styles.css"/>
+
+
+<title>Дерябино</title>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+<meta name="google-site-verification" content="KLi7IdzDGThjqfWmYm-0MNKwhlKTqqOcHUX_gEh2tsQ">
+
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-22846899-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? '/web/20140325015443/https://ssl' : '/web/20140325015443/http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+<meta name="wot-verification" content="21626737563a027e445f"/> 
+</head>
+<body style="background-color:#CCCC99">
+
+
+<!-- BEGIN WAYBACK TOOLBAR INSERT -->
+<script type="text/javascript" src="/static/js/disclaim-element.js" ></script>
+<script type="text/javascript" src="/static/js/graph-calc.js" ></script>
+<script type="text/javascript">//<![CDATA[
+var __wm = (function(imgWidth,imgHeight,yearImgWidth,monthImgWidth){
+var wbPrefix = "/web/";
+var wbCurrentUrl = "http://www.deryabino.ru/deryabino.htm";
+
+var firstYear = 1996;
+var displayDay = "25";
+var displayMonth = "Март";
+var displayYear = "2014";
+var prettyMonths = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+var $D=document,$=function(n){return document.getElementById(n)};
+var trackerVal,curYear = -1,curMonth = -1;
+var yearTracker,monthTracker;
+function showTrackers(val) {
+  if (val===trackerVal) return;
+  var $ipp=$("wm-ipp");
+  var $y=$("displayYearEl"),$m=$("displayMonthEl"),$d=$("displayDayEl");
+  if (val) {
+    $ipp.className="hi";
+  } else {
+    $ipp.className="";
+    $y.innerHTML=displayYear;$m.innerHTML=displayMonth;$d.innerHTML=displayDay;
+  }
+  yearTracker.style.display=val?"inline":"none";
+  monthTracker.style.display=val?"inline":"none";
+  trackerVal = val;
+}
+function trackMouseMove(event,element) {
+  var eventX = getEventX(event);
+  var elementX = getElementX(element);
+  var xOff = Math.min(Math.max(0, eventX - elementX),imgWidth);
+  var monthOff = xOff % yearImgWidth;
+
+  var year = Math.floor(xOff / yearImgWidth);
+  var monthOfYear = Math.min(11,Math.floor(monthOff / monthImgWidth));
+  // 1 extra border pixel at the left edge of the year:
+  var month = (year * 12) + monthOfYear;
+  var day = monthOff % 2==1?15:1;
+  var dateString = zeroPad(year + firstYear) + zeroPad(monthOfYear+1,2) +
+    zeroPad(day,2) + "000000";
+
+  $("displayYearEl").innerHTML=year+firstYear;
+  $("displayMonthEl").innerHTML=prettyMonths[monthOfYear];
+  // looks too jarring when it changes..
+  //$("displayDayEl").innerHTML=zeroPad(day,2);
+  var url = wbPrefix + dateString + '/' +  wbCurrentUrl;
+  $("wm-graph-anchor").href=url;
+
+  if(curYear != year) {
+    var yrOff = year * yearImgWidth;
+    yearTracker.style.left = yrOff + "px";
+    curYear = year;
+  }
+  if(curMonth != month) {
+    var mtOff = year + (month * monthImgWidth) + 1;
+    monthTracker.style.left = mtOff + "px";
+    curMonth = month;
+  }
+}
+function hideToolbar() {
+  $("wm-ipp").style.display="none";
+}
+function bootstrap() {
+  var $spk=$("wm-ipp-sparkline");
+  yearTracker=$D.createElement('div');
+  yearTracker.className='yt';
+  with(yearTracker.style){
+    display='none';width=yearImgWidth+"px";height=imgHeight+"px";
+  }
+  monthTracker=$D.createElement('div');
+  monthTracker.className='mt';
+  with(monthTracker.style){
+    display='none';width=monthImgWidth+"px";height=imgHeight+"px";
+  }
+  $spk.appendChild(yearTracker);
+  $spk.appendChild(monthTracker);
+
+  var $ipp=$("wm-ipp");
+  $ipp&&disclaimElement($ipp);
+}
+return{st:showTrackers,mv:trackMouseMove,h:hideToolbar,bt:bootstrap};
+})(500, 27, 25, 2);//]]>
+</script>
+<style type="text/css">
+body {
+  margin-top:0 !important;
+  padding-top:0 !important;
+  min-width:800px !important;
+}
+</style>
+<div id="wm-ipp" lang="en" style="display:none;">
+
+<div style="position:fixed;left:0;top:0;width:100%!important">
+<div id="wm-ipp-inside">
+   <table style="width:100%;"><tbody><tr>
+   <td id="wm-logo">
+       <a href="/web/" title="Wayback Machine home page"><img src="/static/images/toolbar/wayback-toolbar-logo.png" alt="Wayback Machine" width="110" height="39" border="0" /></a>
+   </td>
+   <td class="c">
+       <table style="margin:0 auto;"><tbody><tr>
+       <td class="u" colspan="2">
+       <form target="_top" method="get" action="/web/form-submit.jsp" name="wmtb" id="wmtb"><input type="text" name="url" id="wmtbURL" value="http://www.deryabino.ru/deryabino.htm" style="width:400px;" onfocus="this.focus();this.select();" /><input type="hidden" name="type" value="replay" /><input type="hidden" name="date" value="20140325015443" /><input type="submit" value="Go" /><span id="wm_tb_options" style="display:block;"></span></form>
+       </td>
+       <td class="n" rowspan="2">
+           <table><tbody>
+           <!-- NEXT/PREV MONTH NAV AND MONTH INDICATOR -->
+           <tr class="m">
+           	<td class="b" nowrap="nowrap">
+		
+		    <a href="/web/20130928034355/http://www.deryabino.ru/deryabino.htm" title="28 сен 2013">СЕНТ.</a>
+		
+		</td>
+		<td class="c" id="displayMonthEl" title="You are here: 1:54:43 мар 25, 2014">МАРТ</td>
+		<td class="f" nowrap="nowrap">
+		
+		    Апр.
+		
+                </td>
+	    </tr>
+           <!-- NEXT/PREV CAPTURE NAV AND DAY OF MONTH INDICATOR -->
+           <tr class="d">
+               <td class="b" nowrap="nowrap">
+               
+                   <a href="/web/20130928034355/http://www.deryabino.ru/deryabino.htm" title="3:43:55 сен 28, 2013"><img src="/static/images/toolbar/wm_tb_prv_on.png" alt="Previous capture" width="14" height="16" border="0" /></a>
+               
+               </td>
+               <td class="c" id="displayDayEl" style="width:34px;font-size:24px;" title="You are here: 1:54:43 мар 25, 2014">25</td>
+	       <td class="f" nowrap="nowrap">
+               
+                   <img src="/static/images/toolbar/wm_tb_nxt_off.png" alt="Next capture" width="14" height="16" border="0"/>
+               
+	       </td>
+           </tr>
+           <!-- NEXT/PREV YEAR NAV AND YEAR INDICATOR -->
+           <tr class="y">
+	       <td class="b" nowrap="nowrap">
+               
+                   <a href="/web/20130319110620/http://www.deryabino.ru/deryabino.htm" title="19 мар 2013"><strong>2013</strong></a>
+               
+               </td>
+               <td class="c" id="displayYearEl" title="You are here: 1:54:43 мар 25, 2014">2014</td>
+	       <td class="f" nowrap="nowrap">
+               
+                   2015
+               
+	       </td>
+           </tr>
+           </tbody></table>
+       </td>
+       </tr>
+       <tr>
+       <td class="s">
+           <a class="t" href="/web/20140325015443*/http://www.deryabino.ru/deryabino.htm" title="See a list of every capture for this URL">31 captures</a>
+           <div class="r" title="Timespan for captures of this URL">16 янв 04 - 25 мар 14</div>
+       </td>
+       <td class="k">
+       <a href="" id="wm-graph-anchor">
+       <div id="wm-ipp-sparkline" title="Explore captures for this URL">
+	 <img id="sparklineImgId" alt="sparklines"
+		 onmouseover="__wm.st(1)" onmouseout="__wm.st(0)"
+		 onmousemove="__wm.mv(event,this)"
+		 width="500"
+		 height="27"
+		 border="0"
+		 src="/web/jsp/graph.jsp?graphdata=500_27_1996:-1:000000000000_1997:-1:000000000000_1998:-1:000000000000_1999:-1:000000000000_2000:-1:000000000000_2001:-1:000000000000_2002:-1:000000000000_2003:-1:000000000000_2004:-1:101000010100_2005:-1:000000000000_2006:-1:000000000000_2007:-1:110100110101_2008:-1:001010200101_2009:-1:001001011000_2010:-1:000000000000_2011:-1:000000000011_2012:-1:100030000100_2013:-1:001000001000_2014:2:001000000000_2015:-1:000000000000" />
+       </div>
+       </a>
+       </td>
+       </tr></tbody></table>
+   </td>
+   <td class="r">
+       <a href="#close" onclick="__wm.h();return false;" style="background-image:url(/static/images/toolbar/wm_tb_close.png);top:5px;" title="Close the toolbar">Close</a>
+       <a href="http://faq.web.archive.org/" style="background-image:url(/static/images/toolbar/wm_tb_help.png);bottom:5px;" title="Get some help using the Wayback Machine">Help</a>
+   </td>
+   </tr></tbody></table>
+</div>
+</div>
+</div>
+<script type="text/javascript">__wm.bt();</script>
+<!-- END WAYBACK TOOLBAR INSERT -->
+
+
+
+<!--Rating@Mail.ru COUNTER--><script language="JavaScript" type="text/javascript"><!--
+d=document;var a='';a+=';r='+escape(d.referrer)
+js=10//--></script><script language="JavaScript1.1" type="text/javascript"><!--
+a+=';j='+navigator.javaEnabled()
+js=11//--></script><script language="JavaScript1.2" type="text/javascript"><!--
+s=screen;a+=';s='+s.width+'*'+s.height
+a+=';d='+(s.colorDepth?s.colorDepth:s.pixelDepth)
+js=12//--></script><script language="JavaScript1.3" type="text/javascript"><!--
+js=13//--></script><script language="JavaScript" type="text/javascript"><!--
+d.write('<img src="/web/20140325015443/http://top.list.ru/counter'+
+'?id=697212;js='+js+a+';rand='+Math.random()+
+'" height=1 width=1/>')
+if(11<js)d.write('<'+'!-- ')//-->
+</script>
+
+<noscript><img src="/web/20140325015443im_/http://top.list.ru/counter?js=na;id=697212" height=1 width=1 alt="">
+</noscript>
+<script language="JavaScript" type="text/javascript">
+<!--if(11<js)d.write('--'+'>')//-->
+</script>
+<!--/COUNTER-->
+<p align="right">vladimir@deryabin.org</p>
+
+<p> <a rel="nofollow" href="/web/20140325015443/http://space-horizon.ru/"><img alt="cosmos" border="0" src="space-horizon.gif"></a></p> 
+
+<div align="right"><a href="/web/20140325015443/http://www.deryabino.ru/sitemap.html">Карта сайта</a></div>
+<p align="center"></p>
+<div align="center">
+  <table width="777" border="1" id="select" align="center">
+    <tr> 
+      <td height="46" width="141"> 
+        <div align="center">
+          <p><a href="1998/deryabin_yu_s.htm">Юрий Степанович Дерябин</a></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/1998/deryabino1998.htm">село 
+            Дерябино в 1998 году</a></font></p>
+        </div>
+      </td>
+      <td height="46" width="116"> 
+        <div align="center"> 
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/verhoturie.htm">Верхотурье</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/merkushino.htm">Меркушино</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="altai/altai.htm">Алтай</a></font></p>
+        </div>
+      </td>
+      <td height="46" width="160"> 
+        <div align="center">
+          <p><a href="Cochstedt/Cochstedt.htm">Гарнизон Кохштедт (Cochstedt)</a></p>
+          <p><font face="Times New Roman, Times, serif"><a href="Cochstedt/Schule37.htm">Школа 
+            №37</a></font><font face="Times New Roman, Times, serif"><a href="Cochstedt/Schule37.htm"> 
+            Магдебург</a></font></p>
+          </div>
+      </td>
+      <td height="46" width="181"> 
+        <div align="center">
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/house.htm">дом 
+            в Дерябино</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/way.htm">дорога 
+            в Дерябино</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/way_deryabino/way_deryabino.html">село 
+            Дерябино на карте Свердловской области</a></font></p>
+          </div>
+      </td>
+      <td height="46" width="145"> 
+        <div align="center">
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/AKyrie/AKyrie_Rus.htm">Вселенская 
+            механика</a></font></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/AKyrie/AKyrie_Engl.htm">Universal 
+            Mechanics</a></p>
+          </div>
+      </td>
+    </tr>
+    <tr> 
+      <td height="145" width="141"> 
+        <div align="center"> 
+          <p><font face="Times New Roman, Times, serif"><a href="hrams_msk.htm">Храмы 
+            Москвы</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/hrams_mo/hrams_mo.htm">Храмы 
+            Подмосковья </a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/hrams_mo/mo_karta/mo_regions.html">Храмы 
+            на карте Подмосковья</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="oka_karta/oka.html">Храмы 
+            на Оке</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="regions/regions.htm">Храмы 
+            областей</a></font></p>
+        </div>
+      </td>
+      <td height="145" width="116"> 
+        <div align="center"> 
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Madzharovo/Madzharovo_201305.htm">Маджарово</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Plovdiv/Plovdiv_201305.htm">Пловдив</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Burgas/Burgas.htm">Бургас</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Sozopol/Sozopol.htm">Созополь</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Nesebr/Nesebr.htm">Несебр</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/V-Tyrnovo/V-Tyrnovo.htm">Велико-Тырново</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Ravadinovo/Ravadinovo.htm">Равадиново</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Ropotamo/Ropotamo.htm">река Ропотамо</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/ZF/ZF.htm">Золото Фракии</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Kamchiya/Kamchiya.htm">Чудные скалы (Люда-Камчия)</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Bulgaria/Kaliakra/Kaliakra.htm">Мыс Калиакра</a></p>
+
+	</div>
+      </td>
+      <td height="145" width="160"> 
+        <div align="center"> 
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Volga/Volga-2012-01/Volga-2012-01.htm">Круиз по Волге Москва 
+            - Питер - Москва на теплоходе Лев Толстой</a></p>
+          <p><a href="Volga/Volga-2012-01/Volga-2012-01-eng.htm">Cruise along 
+            the Volga, Moscow - PETERBURG - Moscow aboard the ship Lev Tolstoy</a></p>
+        </div>
+      </td>
+      <td height="145" width="181"> 
+        <div align="center"> 
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Volga/Volga-Osen-01/Volga-Osen-01.htm">Круиз 
+            по Волге Москва - Астрахань - Н.Новгород на теплоходе Лев Толстой</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Volga/Volga-Osen-01/Volga-Osen-01-eng.htm">Cruise on the 
+            Volga Moscow - Astrakhan - Nizhny Novgorod on the ship Lev Tolstoy</a></p>
+          </div>
+      </td>
+      <td height="145" width="145"> 
+        <div align="center">
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Norway/Trondheim/Trondheim.htm">Тронхейм</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Norway/Roros/Roros.htm">Рёрус</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Norway/Orkanger/Orkanger.htm">Оркангер</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Norway/Sverresborg/Sverresborg.htm">Sverresborg</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/China/Letniy_Dvoretz/Letniy_Dvoretz.htm">Парки Пекина</a></p>
+
+        </div>
+      </td>
+    </tr>
+    <tr> 
+      <td height="47" width="141"> 
+        <div align="center">
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/N-Peredelkino/N-Peredelkino.htm">Ново-Переделкино 
+            летом</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/N-Peredelkino/Zima/N-Peredelkino-Zima.htm">Ново-Переделкино 
+            зимой </a> </p>
+        </div>
+      </td>
+      <td height="47" width="116"> 
+        <div align="center"> 
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Moda_History/Moda_History-19.htm">История моды</a></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/flowers/flowers.htm">Цветы 
+            - 2008</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/flowers/VDNH/2009/flowers-2009-01.htm">Цветы 
+            - 2009</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/flowers/VDNH/2011/flowers-2011-01.htm">Цветы 
+            - 2011</a> </font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/flowers/Crocus/2012/flowers-2012-01.htm">Цветы 
+            - 2012</a></font></p>
+          </div>
+      </td>
+      <td height="47" width="160"> 
+        <div align="center"><font face="Times New Roman, Times, serif"><a href="genealog/deryabiny.html">Генеалогия 
+          Дерябиных</a></font></div>
+      </td>
+      <td height="47" width="181"> 
+        <div align="center"> 
+          <p><font face="Times New Roman, Times, serif"><a href="/web/20140325015443/http://www.deryabino.ru/ptaha/ptaha.htm">Птицы</a></font></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Snakes/Snakes.htm">Змеи</a></p>
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/ptaha/BirdsPlace/BirdsPlace.htm">Места наблюдений птиц в Болгарии</a></p>
+          </div>
+      </td>
+      <td height="47" width="145"> 
+        <div align="center"> 
+          <p><a href="/web/20140325015443/http://www.deryabino.ru/Alpes/Lindau.htm">Альпы и Бавария</a></p>
+          <p><a href="Germany/Berlin/Berlin.htm">Берлин</a></p>
+          <p> <a href="/web/20140325015443/http://www.deryabino.ru/Germany/Magdeburg/Magdeburg.htm">Магдебург</a></p>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+
+  <table width="55%" border="1" style="border-color:#CCCC99" bgcolor="#CCCC99">
+    <tr> 
+      <td height="40"> 
+        <div align="center"> 
+          <p align="center"><font face="Courier New, Courier, mono" size="5">Примеры 
+            использования объективов</font></p>
+          </div>
+      </td>
+    </tr>
+  </table>
+
+  
+<table width="804" border="1" name="select" align="center" bordercolor="#666666" bgcolor="#CCCC99" height="203" bordercolordark="#CCCC99">
+  <tr bordercolor="#999999" bgcolor="#CCCC99"> 
+    <td height="46" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_14-28/Sigma_14-28.htm">Sigma 
+        14/2.8</a></div>
+    </td>
+    <td height="46" width="124"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_20-18/Sigma_20-18.htm">Sigma 
+        20/1.8</a></div>
+    </td>
+    <td height="46" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_24-18/Sigma_24-18.htm">Sigma 
+        24/1.8</a></div>
+    </td>
+    <td height="46" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_105-28/Sigma_105-28.htm">Sigma 
+        105/2.8</a></div>
+    </td>
+    <td height="46" width="121"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_150-28/Sigma_150-28.htm">Sigma 
+        150/2.8</a></div>
+    </td>
+    <td height="46" width="118"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_400-56/Sigma_400-56.htm">Sigma 
+        400/5.6 APO Tele Macro HSM for Canon</a></div>
+    </td>
+  </tr>
+  <tr bordercolor="#999999" bgcolor="#CCCC99"> 
+    <td height="46" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Distagon_25-28/Distagon_25-28.htm">Distagon 
+        25/2.8</a></div>
+    </td>
+    <td height="46" width="124"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Zuiko_50-12/zuiko_50-12.htm">Zuiko 
+        50/1.2</a></div>
+    </td>
+    <td height="46" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Zuiko_55-12/Zuiko_55-12.htm">Zuiko 
+        55/1.2</a></div>
+    </td>
+    <td height="46" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Zuiko_180-28/Zuiko_180-28.htm">Zuiko 
+        180/2.8</a></div>
+    </td>
+    <td height="47" width="121"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Summicron_90-20/Summicron_90-20.htm">Summicron 
+        90/2.0</a></div>
+    </td>
+    <td height="47" width="118"> 
+      <p align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Elmarit_180-28/Elmarit_180-28.htm">Elmarit 
+        180/2.8</a></p>
+    </td>
+  </tr>
+  <tr bordercolor="#999999" bgcolor="#CCCC99"> 
+    <td height="47" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Tamron_18-200/Tamron_18-200.htm">Tamron 
+        18-200</a></div>
+    </td>
+    <td height="47" width="124"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Tamron_28-75/Tamron_28-75.htm">Tamron 
+        28-75</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Tamron_90-28/Tamron_90-28.htm">Tamron 
+        90/2.8</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Peleng_8-35/Peleng_8-35.htm">Пеленг 
+        8/3.5 А</a></div>
+    </td>
+    <td height="47" width="121"> 
+      <p align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Nikkor_300-28/Nikkor_300-28.htm">Nikkor 
+        300/2.8</a></p>
+    </td>
+    <td height="47" width="118"> 
+      <p align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Nikkor_14-24/Nikkor_14-24-01.htm">Nikkor 
+        14-24 </a></p>
+    </td>
+  </tr>
+  <tr bordercolor="#999999" bgcolor="#CCCC99"> 
+    <td height="47" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_10-22/Canon_10-22.htm">Canon 
+        10-22</a></div>
+    </td>
+    <td height="47" width="124"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_24-14/Canon_24-14.htm">Canon 
+        24/1.4L II </a> </div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_50-12/Canon_50-12.htm">Canon 
+        50/1.2L</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_80-200/Canon_80-200.htm">Canon 
+        80-200/2.8L</a></div>
+    </td>
+    <td height="47" width="121"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_135-20/Canon_135-20.htm">Canon 
+        135/2.0L</a></div>
+    </td>
+    <td height="47" width="118"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_200-28/Canon_200-28.htm">Canon 
+        200/2.8L</a></div>
+    </td>
+  </tr>
+  <tr bordercolor="#999999"> 
+    <td height="47" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_500-4/Canon_500-4.htm">Canon 
+        500/4L IS</a></div>
+    </td>
+    <td height="47" width="124"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_400-56/Canon_400-56.htm">Canon 
+        400/5.6L </a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Rodenstock_68-10/Rodenstock_68-10.htm">Rodenstock 
+        XR-Heligon 68/0.75</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Tokina_300-28/Tokina_300-28-01.htm">Tokina 
+        300/2.8 II</a></div>
+    </td>
+    <td height="47" width="121"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_15-28/Sigma_15-28.htm">Sigma 
+        15/2.8</a></div>
+    </td>
+    <td height="47" width="118"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Rollei_21-4/Rollei_21-4.htm">Rollei 
+        21/4</a></div>
+    </td>
+  </tr>
+  <tr bordercolor="#999999"> 
+    <td height="47" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Samyang_85-14/Samyang_85-14.htm">Samyang 
+        85/1.4</a></div>
+    </td>
+    <td height="47" width="124"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Zeiss_85-14/Zeiss_85-14.htm">Zeiss 
+        85/1.4</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Panas_100-300/Panas_100-300.htm">Panasonic 
+        100-300/4-5,6</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Yupiter_250-35/Yupiter_250-35.htm">Юпитер 
+        36Б 250/3.5 </a></div>
+    </td>
+    <td height="47" width="121"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_28-70/Canon_28-70.htm">Canon 
+        28-70/2.8L</a></div>
+    </td>
+    <td height="47" width="118"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_FD85-12/Canon_FD85-12.htm">Canon 
+        FD 85/1.2L</a></div>
+    </td>
+  </tr>
+  <tr bordercolor="#999999"> 
+    <td height="47" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Canon_20-35/Canon_20-35.htm">Canon 
+        20-35/3.5-4.5 </a></div>
+    </td>
+    <td height="47" width="124"> 
+      <div align="center"> 
+        <p><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Nikkor_28-80/Nikkor_28-80-01.htm">Nikkor 
+          28-80/3.3-5.6 </a></p>
+      </div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_300-4/Sigma_300-4.htm">Sigma 
+        300/4.0 APO Tele MACRO for Nikon</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Nikkor_105-28/Nikkor_105-28.htm">Nikon 
+        105mm f/2.8G IF-ED AF-S VR Micro-Nikkor</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Tamron_70-200/Tamron_70-200.htm">Tamron 
+        SP AF 70-200mm F/2.8 Di LD (IF) Macro</a></div>
+    </td>
+    <div align="center"></div>
+    <td height="47" width="118"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sigma_400-56_Nikon/Sigma_400-56_Nikon.htm">Sigma 
+        400/5.6 APO Tele Macro for Nikon</a></div>
+    </td>
+  </tr>
+  <tr bordercolor="#999999" bgcolor="#CCCC99"> 
+    <td height="47" width="123"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Nikkor_55-28/Nikkor_55-28.htm">Micro-Nikkor 
+        55/2.8 MF</a></div>
+    </td>
+    <td height="47" width="124"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Zeiss_28-85/Zeiss_28-85.htm">Carl Zeiss Vario-Sonnar 28-85/3.3-4.0</a></div>
+
+      </div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Zeiss_80-200/Zeiss_80-200.htm">Carl Zeiss Vario-Sonnar 80-200/4.0</a></div>
+
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"><a href="/web/20140325015443/http://www.deryabino.ru/Lenses/Sears_80-200/Sears_80-200.htm">Sears 80-200/4.0 MC</a></div>
+    </td>
+    <td height="47" width="139"> 
+      <div align="center"></div>
+    </td>
+    <div align="center"></div>
+    <td height="47" width="118"> 
+      <div align="center"></div>
+    </td>
+  </tr>
+</table>
+
+
+
+
+<p>
+<font size="2">
+ Туристическая виза в испанию. <a href="/web/20140325015443/http://www.spainvisa.ru/" target="_blank">Туристические визы в испанию</a>. .  Стоимость визы в китай. <a href="/web/20140325015443/http://chinavisa.ru/konsulskiy-sbor-dlya-vizy-v-kitay-viza-v-kitay-stoimost.htm" target="_blank">Оформление многократной визы в китай стоимость</a>. </font>
+<br>
+</p>
+
+<div>
+<center>
+<font size="2">
+ <a href="/web/20140325015443/http://other.joosy.ru/questions/105415" target="_blank">Куда жаловаться на агентство недвижимости? Не</a> .  <a href="/web/20140325015443/http://1estet.com/anticellyulitnyy--massazh" target="_blank">обертывание курсы</a> </font>
+<br>
+</center>
+</div>
+
+
+  <table width="55%" border="1">
+    <tr> 
+      <td height="48"> 
+        <div align="center">
+          <p align="center"><a href="/web/20140325015443/http://www.deryabino.ru/flowers/VDNH/2010/flowers-2010-01.htm">17-я 
+            Международная выставка цветов, растений, оборудования и материалов 
+            для декоративного садоводства и цветочного бизнеса - "ЦВЕТЫ-2010"</a> 
+          </p>
+          <p align="center"><font color="#000000">страницы: <a href="flowers/VDNH/2009/flowers-2009-01.htm">1</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-02.htm">2</a> <a href="flowers/VDNH/2009/flowers-2009-03.htm">3</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-04.htm">4</a> <a href="flowers/VDNH/2009/flowers-2009-05.htm">5</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-06.htm">6</a> <a href="flowers/VDNH/2009/flowers-2009-07.htm">7</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-08.htm">8</a> <a href="flowers/VDNH/2009/flowers-2009-09.htm">9</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-10.htm">10</a> <a href="flowers/VDNH/2009/flowers-2009-11.htm">11</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-12.htm">12</a> <a href="flowers/VDNH/2009/flowers-2009-13.htm">13</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-14.htm">14</a> <a href="flowers/VDNH/2009/flowers-2009-15.htm">15</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-16.htm">16</a> <a href="flowers/VDNH/2009/flowers-2009-17.htm">17</a> 
+            <a href="flowers/VDNH/2009/flowers-2009-18.htm">18</a> <a href="flowers/VDNH/2009/flowers-2009-19.htm">19</a><a href="flowers/VDNH/2009/flowers-2009-16.htm"> 
+            </a></font></p>
+          <p align="center"><font color="#000000"><a href="flowers/efdesign-2009/efdesign-2009.htm">Костюмы 
+            из цветов и растений &quot;ОБРАЗЦЫ РОДНОЙ ПРИРОДЫ&quot;</a></font></p>
+          <p align="center"><font color="#000000"><a href="flowers/efdesign-2009/efdesign-2009.htm">на 
+            Выставке &quot;ЦВЕТЫ-2009&quot;</a></font></p>
+          <p align="center"><a href="/web/20140325015443/http://www.deryabino.ru/flowers/VDNH/2011/flowers-2011-01.htm">18-я 
+            Международная выставка цветов, растений, оборудования и материалов 
+            для декоративного садоводства и цветочного бизнеса - "ЦВЕТЫ-2011"</a> 
+          </p>
+          <p align="center"><a href="flowers/efdesign-2011/efdesing-2011-17.htm">Флористический 
+            показ &quot;Бархатный сезон&quot;</a></p>
+        </div>
+      </td>
+    </tr>
+  </table>
+
+
+
+
+
+
+<br>
+</div>
+<table width="745" border="0" cellspacing="5" cellpadding="0" align="center" id="deryabino" style="border-color:#CCCCCC">
+
+  <tr> 
+    <th colspan="3" height="57" nowrap bgcolor="#FFFFFF" align="center"><font face="System"><b><font face="Times New Roman, Times, serif" size="5">село 
+      Дерябино</font> </b></font></th>
+  </tr>
+  <tr> 
+    <td height="241" width="404"><font face="Courier New, Courier, mono"><i><font size="2">Вид 
+      села с правого берега реки Тура</font></i></font></td>
+    <td height="241" align="center" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino01.htm"><img name="Image1" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32001.jpg" width="311" height="239" alt=""></a> 
+    </td>
+  </tr>
+  <tr> 
+    <td width="404" height="241"> 
+      <div align="left"><font face="Courier New, Courier, mono"><i><font size="2">Центральная 
+        часть села</font></i></font></div>
+    </td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino02.htm"><img name="Image2" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32002.jpg" width="320" height="240" alt=""></a></td>
+  </tr>
+  <tr> 
+    <td width="404" height="241"><font face="Courier New, Courier, mono"><i><font size="2">Вид 
+      на село со стороны кладбища</font></i></font></td>
+    <td align="center" height="240" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino03.htm"><img name="Image3" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32003.jpg" width="320" height="240"  alt=""></a></td>
+  </tr>
+
+  <tr> 
+    <td width="404" height="286"> 
+      <p><font face="Courier New, Courier, mono"><i><font size="2">Христорождественская 
+        церковь, каменная, двухэтажная, двухпрестольная. Заложена в 1794 г. и 
+        освящена 14 января 1799 г. Нижний храм в честь Рождества Христова. Верхний 
+        храм в честь рождества прор. Иоанна Предтечи. В 1922 г. изъято 38 фунтов 
+        47 золотников серебра (15,7 кг.). Закрыта в 1930 г., обновленческой ориентации. 
+        Снесена колокольня в 1948г. <a href="verhoturie.htm">На карте</a> Верхотурского 
+        уезда 1735г. указана церковь в с.Дерябино. Отсюда возникает предположение, 
+        что до 1794г. в селе была деревянная церковь, построенная ранее 1735г.</font></i></font></p>
+    </td>
+
+    <td align="center" height="286" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino04.htm"><img name="Image4" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32004.jpg" width="320" height="240" alt=""></a></td>
+
+  </tr>
+
+  <tr> 
+    <td width="404"><font size="2" face="Courier New, Courier, mono"><i>Современное 
+      внутреннее убранство</i></font> <font face="Courier New, Courier, mono"><i><font size="2">Христорождественской 
+      церкви </font></i></font></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino04.htm"><img name="Image5" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32005.jpg" width="320" height="240" alt=""></a></td>
+  </tr>
+  <tr> 
+    <td width="404" height="214"><i><font size="2" face="Courier New, Courier, mono">Сохранившаяся 
+      настенная роспись </font><font face="Courier New, Courier, mono"><i><font size="2">Христорождественской 
+      церкви</font></i></font></i></td>
+    <td width="160" height="214" align="center" valign="top"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino04.htm"><img name="Image6" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32006.jpg" width="160" height="213" alt=""></a></td>
+    <td width="160" height="214" align="center" valign="top"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino04.htm"><img name="Image7" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32007.jpg" width="160" height="213" alt=""></a></td>
+  </tr>
+  <tr> 
+    <td width="404"><i><font size="2" face="Courier New, Courier, mono">Братская 
+      могила на сельском кладбище</font></i></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino05.htm"><img name="Image8" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32008.jpg" width="320" height="240" alt=""></a></td>
+  </tr>
+  <tr> 
+    <td width="404"><i><font face="Courier New, Courier, mono" size="2">Пруд в 
+      селе</font></i></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino06.htm"><img name="Image9" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32009.jpg" width="320" height="240" alt=""></a></td>
+  </tr>
+  <tr> 
+    <td width="404"><i><font face="Courier New, Courier, mono" size="2">Правый 
+      берег реки Тура</font></i></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="/web/20140325015443/http://www.deryabino.ru/Selo/deryabino07.htm"><img name="Image10" border="0" src="/web/20140325015443im_/http://www.deryabino.ru/deryabino32010.jpg" width="320" height="240" alt=""></a></td>
+  </tr>
+
+</table>
+<p><a href="mailto:vladimir@deryabin.org">vladimir@deryabin.org</a> </p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+
+<p><a href="/web/20140325015443/http://www.china-shore.com/"><font color="#800080" size="3">Китайские "прелести" с историями и легендами</font></a></p>
+
+<a rel="nofollow" href="/web/20140325015443/http://yandex.ru/cy?base=0&amp;host=www.deryabino.ru"><img src="/web/20140325015443im_/http://www.yandex.ru/cycounter?www.deryabino.ru" width="88" height="31" alt="Яндекс цитирования" border="0"></a>
+<!--Rating@Mail.ru LOGO-->
+<a target=_top  rel="nofollow" href="/web/20140325015443/http://top.mail.ru/jump?from=697212"><img src="/web/20140325015443im_/http://top.list.ru/counter?id=697212;t=48;l=1" border=0 height=31 width=88 alt="Рейтинг@Mail.ru"></a>
+<!--/LOGO-->
+
+<a rel="nofollow" href="/web/20140325015443/http://validator.w3.org/check?uri=referer"><img border="0" src="/web/20140325015443im_/http://www.w3.org/Icons/valid-html401" alt="Valid HTML 4.01 Transitional" height="31" width="88"></a>
+<!--Rasfokus.com--><a href='/web/20140325015443/http://rasfokus.ru/' style="vertical-align:top;display:inline-block;margin:0px;background:#FF3333 url(/web/20140325015443im_/http://rasfokus.net/photo.png) no-repeat scroll left top;width:88px;height:31px;text-decoration:none;text-align:center;font-size:12px;font-weight:regular;font-family:Arial;color:#FFF !important;overflow:hidden;line-height:49px;" target='_blank' title='Фото Photo'>Фото</a> <!--Rasfokus.com-->
+
+
+</body>
+
+</html>
+
+
+
+
+
+<!--
+     FILE ARCHIVED ON 1:54:43 мар 25, 2014 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:57:24 июл 2, 2015.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
