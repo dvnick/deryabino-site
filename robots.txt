@@ -1,0 +1,5 @@
+allow: *
+Sitemap: http://www.deryabino.ru/sitemap.xml
+#static archeve www-address
+#noindex dynamic modules on the page (today, tomorrow etc)
+#<META NAME="robots" CONTENT="noindex">
