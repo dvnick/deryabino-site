@@ -1,0 +1,61 @@
+<html>
+<head>
+<title>Ильинская церковь с.Абакумово Пронского района Рязанской обл.</title>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1251">
+
+
+<script type="text/javascript">
+
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-22846899-1']);
+  _gaq.push(['_trackPageview']);
+
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+
+</script>
+</noindex>
+
+</head>
+
+<body bgcolor="#CCFFFF">
+<!--Rating@Mail.ru COUNTER--><script language="JavaScript" type="text/javascript"><!--
+d=document;var a='';a+=';r='+escape(d.referrer)
+js=10//--></script><script language="JavaScript1.1" type="text/javascript"><!--
+a+=';j='+navigator.javaEnabled()
+js=11//--></script><script language="JavaScript1.2" type="text/javascript"><!--
+s=screen;a+=';s='+s.width+'*'+s.height
+a+=';d='+(s.colorDepth?s.colorDepth:s.pixelDepth)
+js=12//--></script><script language="JavaScript1.3" type="text/javascript"><!--
+js=13//--></script><script language="JavaScript" type="text/javascript"><!--
+d.write('<img src="http://top.list.ru/counter'+
+'?id=697212;js='+js+a+';rand='+Math.random()+
+'" height=1 width=1/>')
+if(11<js)d.write('<'+'!-- ')//--></script><noscript><img
+src="http://top.list.ru/counter?js=na;id=697212"
+height=1 width=1 alt=""/></noscript><script language="JavaScript" type="text/javascript"><!--
+if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
+<h3>Ильинская церковь с.Абакумово Пронского района Рязанской обл.</h3>
+<img src="http://www.scinet.ru/hrams/regions/62_ryazanskaya/62_11/62640110101.jpg">
+<img src="http://www.scinet.ru/hrams/regions/62_ryazanskaya/62_11/62640110102.jpg">
+<p></p>
+<p>фото: Андрей Агафонов</p>
+<p><a href="http://www.deryabino.ru/regions/62_ryazanskaya/62_11_pronskiy/62_11_pronskiy.htm">вернуться к списку храмов</a></p>
+<!--Rating@Mail.ru LOGO--><a target=_top
+href="http://top.mail.ru/jump?from=697212"><img
+src="http://top.list.ru/counter?id=697212;t=48;l=1"
+border=0 height=31 width=88
+alt="Рейтинг@Mail.ru"/></a><!--/LOGO-->
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>
+

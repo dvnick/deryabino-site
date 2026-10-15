@@ -1,0 +1,18 @@
+<html>
+<head>
+<img src="190909/ptaha01_190909.jpg">
+<img src="190909/ptaha02_190909.jpg">
+<img src="190909/ptaha03_190909.jpg">
+<img src="190909/ptaha04_190909.jpg">
+<img src="190909/ptaha05_190909.jpg">
+<img src="190909/ptaha06_190909.jpg">
+<img src="190909/ptaha07_190909.jpg">
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>

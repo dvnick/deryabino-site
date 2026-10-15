@@ -1,0 +1,32 @@
+<html>
+<head>
+<img src="250709/ptaha01_250709.jpg">
+<img src="250709/ptaha02_250709.jpg">
+<img src="250709/ptaha03_250709.jpg">
+<img src="250709/ptaha04_250709.jpg">
+<img src="250709/ptaha05_250709.jpg">
+<img src="250709/ptaha06_250709.jpg">
+<img src="250709/ptaha07_250709.jpg">
+<img src="250709/ptaha08_250709.jpg">
+<img src="250709/ptaha09_250709.jpg">
+<img src="250709/ptaha10_250709.jpg">
+<img src="250709/ptaha11_250709.jpg">
+<img src="250709/ptaha12_250709.jpg">
+<img src="250709/ptaha13_250709.jpg">
+<img src="250709/ptaha15_250709.jpg">
+<img src="250709/ptaha16_250709.jpg">
+<img src="250709/ptaha17_250709.jpg">
+<img src="250709/ptaha18_250709.jpg">
+<img src="250709/ptaha19_250709.jpg">
+<img src="250709/ptaha20_250709.jpg">
+<img src="250709/ptaha21_250709.jpg">
+<? include ($_SERVER['DOCUMENT_ROOT'] . '/adv/banner_bottom_ts.php'); ?>
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>

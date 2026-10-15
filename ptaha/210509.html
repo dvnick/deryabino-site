@@ -1,0 +1,19 @@
+<html>
+<head>
+<img src="210509/ptaha01_210509.jpg">
+<img src="210509/ptaha02_210509.jpg">
+<img src="210509/ptaha03_210509.jpg">
+<img src="210509/ptaha04_210509.jpg">
+<img src="210509/ptaha05_210509.jpg">
+<img src="210509/ptaha06_210509.jpg">
+<img src="210509/ptaha07_210509.jpg">
+<? include ($_SERVER['DOCUMENT_ROOT'] . '/adv/banner_bottom_ts.php'); ?>
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>

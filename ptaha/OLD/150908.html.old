@@ -1,0 +1,36 @@
+<html>
+<head>
+<img src="150908/ptaha01_150908.jpg">
+<img src="150908/ptaha02_150908.jpg">
+<img src="150908/ptaha03_150908.jpg">
+<img src="150908/ptaha04_150908.jpg">
+<img src="150908/ptaha05_150908.jpg">
+<img src="150908/ptaha06_150908.jpg">
+<img src="150908/ptaha07_150908.jpg">
+<img src="150908/ptaha08_150908.jpg">
+<img src="150908/ptaha09_150908.jpg">
+<img src="150908/ptaha10_150908.jpg">
+<img src="150908/ptaha11_150908.jpg">
+<img src="150908/ptaha12_150908.jpg">
+<img src="150908/ptaha13_150908.jpg">
+<img src="150908/ptaha14_150908.jpg">
+<img src="150908/ptaha15_150908.jpg">
+<img src="150908/ptaha16_150908.jpg">
+<img src="150908/ptaha17_150908.jpg">
+<img src="150908/ptaha18_150908.jpg">
+<img src="150908/ptaha19_150908.jpg">
+<img src="150908/ptaha20_150908.jpg">
+<img src="150908/ptaha21_150908.jpg">
+<img src="150908/ptaha22_150908.jpg">
+<img src="150908/ptaha23_150908.jpg">
+<img src="150908/ptaha24_150908.jpg">
+<img src="150908/ptaha25_150908.jpg">
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>

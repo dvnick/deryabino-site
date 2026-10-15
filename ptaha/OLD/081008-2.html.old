@@ -1,0 +1,32 @@
+<html>
+<head>
+<img src="081008/ptaha01_081008.jpg">
+<img src="081008/ptaha02_081008.jpg">
+<img src="081008/ptaha03_081008.jpg">
+<img src="081008/ptaha04_081008.jpg">
+<img src="081008/ptaha05_081008.jpg">
+<img src="081008/ptaha06_081008.jpg">
+<img src="081008/ptaha07_081008.jpg">
+<img src="081008/ptaha08_081008.jpg">
+<img src="081008/ptaha09_081008.jpg">
+<img src="081008/ptaha10_081008.jpg">
+<img src="081008/ptaha11_081008.jpg">
+<img src="081008/ptaha12_081008.jpg">
+<img src="081008/ptaha13_081008.jpg">
+<img src="081008/ptaha14_081008.jpg">
+<img src="081008/ptaha15_081008.jpg">
+<img src="081008/ptaha16_081008.jpg">
+<img src="081008/ptaha17_081008.jpg">
+<img src="081008/ptaha18_081008.jpg">
+<img src="081008/ptaha19_081008.jpg">
+<img src="081008/ptaha20_081008.jpg">
+<img src="081008/ptaha21_081008.jpg">
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>

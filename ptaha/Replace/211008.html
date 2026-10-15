@@ -1,0 +1,25 @@
+<html>
+<head>
+<img src="211008/ptaha01_211008.jpg">
+<img src="211008/ptaha02_211008.jpg">
+<img src="211008/ptaha03_211008.jpg">
+<img src="211008/ptaha04_211008.jpg">
+<img src="211008/ptaha05_211008.jpg">
+<img src="211008/ptaha06_211008.jpg">
+<img src="211008/ptaha07_211008.jpg">
+<img src="211008/ptaha08_211008.jpg">
+<img src="211008/ptaha09_211008.jpg">
+<img src="211008/ptaha10_211008.jpg">
+<img src="211008/ptaha11_211008.jpg">
+<img src="211008/ptaha12_211008.jpg">
+<img src="211008/ptaha13_211008.jpg">
+<? include ($_SERVER['DOCUMENT_ROOT'] . '/adv/banner_bottom_ts.php'); ?>
+<?php
+include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
+$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
+$o['charset']='windows-1251';
+$client_lnk = new MLClient($o);
+echo $client_lnk->build_links();
+?>
+</body>
+</html>
