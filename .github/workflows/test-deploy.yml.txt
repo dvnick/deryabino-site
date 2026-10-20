@@ -1,0 +1,103 @@
+name: Test file deployment
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reg-ru-deployment
+  cancel-in-progress: false
+
+jobs:
+  test-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Get repository files
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Upload and verify one test file
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import ftplib
+          import io
+          import os
+          import ssl
+          import sys
+          from pathlib import Path
+
+          filename = "github-deploy-test.txt"
+          stage = "Reading local test file"
+          ftp = None
+
+          try:
+              data = Path(filename).read_bytes()
+              if not data or len(data) > 1024:
+                  raise ValueError("Unexpected test file size")
+
+              stage = "Connecting with TLS"
+              ftp = ftplib.FTP_TLS(
+                  context=ssl.create_default_context(),
+                  timeout=30,
+              )
+              ftp.connect(os.environ["FTP_SERVER"].strip(), 21)
+              ftp.auth()
+
+              stage = "Logging in"
+              ftp.login(
+                  os.environ["FTP_USERNAME"],
+                  os.environ["FTP_PASSWORD"],
+              )
+              ftp.prot_p()
+              ftp.set_pasv(True)
+
+              stage = "Opening site directory"
+              ftp.cwd("/www/deryabino.com/")
+
+              stage = "Checking destination"
+              names = {
+                  name.rstrip("/").rsplit("/", 1)[-1]
+                  for name in ftp.nlst()
+              }
+              if filename in names:
+                  raise FileExistsError(
+                      "Test file already exists; refusing to overwrite"
+                  )
+
+              stage = "Uploading test file"
+              ftp.storbinary(
+                  "STOR " + filename,
+                  io.BytesIO(data),
+              )
+
+              stage = "Verifying uploaded contents"
+              downloaded = io.BytesIO()
+              ftp.retrbinary(
+                  "RETR " + filename,
+                  downloaded.write,
+              )
+              if downloaded.getvalue() != data:
+                  raise ValueError("Uploaded contents differ")
+
+              print("SUCCESS: Test file uploaded and verified.")
+              print("Existing site files were not overwritten.")
+              print("No files were deleted.")
+
+          except Exception as exc:
+              print(f"FAILED at stage: {stage}")
+              print(f"Error type: {type(exc).__name__}")
+              sys.exit(1)
+          finally:
+              if ftp is not None:
+                  ftp.close()
+          PY
