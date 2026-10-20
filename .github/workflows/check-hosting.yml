@@ -1,0 +1,83 @@
+name: Check REG.RU connection
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+
+    steps:
+      - name: Check secure connection and site directory
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import ftplib
+          import os
+          import ssl
+          import sys
+
+          stage = "Checking settings"
+          ftp = None
+
+          try:
+              settings = {}
+              for name in ("FTP_SERVER", "FTP_USERNAME", "FTP_PASSWORD"):
+                  value = os.environ.get(name, "")
+                  if not value:
+                      raise ValueError(f"Missing secret: {name}")
+                  settings[name] = value
+
+              stage = "Connecting and checking TLS certificate"
+              ftp = ftplib.FTP_TLS(
+                  context=ssl.create_default_context(),
+                  timeout=30,
+              )
+              ftp.connect(settings["FTP_SERVER"].strip(), 21)
+              ftp.auth()
+
+              stage = "Logging in"
+              ftp.login(
+                  settings["FTP_USERNAME"],
+                  settings["FTP_PASSWORD"],
+              )
+              ftp.prot_p()
+              ftp.set_pasv(True)
+
+              stage = "Opening site directory"
+              ftp.cwd("/www/deryabino.com/")
+
+              stage = "Reading directory listing"
+              names = ftp.nlst()
+              has_index = any(
+                  name.rstrip("/").rsplit("/", 1)[-1] == "index.html"
+                  for name in names
+              )
+              if not has_index:
+                  raise FileNotFoundError("index.html not found")
+
+              print("SUCCESS: Secure login completed.")
+              print("SUCCESS: Site directory is accessible.")
+              print("SUCCESS: index.html is present.")
+              print("No files were uploaded, changed or deleted.")
+
+          except Exception as exc:
+              print(f"FAILED at stage: {stage}")
+              print(f"Error type: {type(exc).__name__}")
+              if isinstance(exc, ssl.SSLCertVerificationError):
+                  print(
+                      "Certificate verification failed. "
+                      "Check the hosting server hostname."
+                  )
+              sys.exit(1)
+          finally:
+              if ftp is not None:
+                  ftp.close()
+          PY
