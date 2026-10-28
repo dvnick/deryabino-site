@@ -1,0 +1,146 @@
+name: Publish site file
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: "File path relative to repository root"
+        required: true
+        default: "github-deploy-test.txt"
+        type: string
+      publish:
+        description: "Upload file (unchecked = preview only)"
+        required: true
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reg-ru-deployment
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Get repository files
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Preview or publish selected file
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          SITE_FILE: ${{ inputs.file }}
+          DO_PUBLISH: ${{ inputs.publish }}
+        shell: bash
+        run: |
+          python3 -u - <<'PY'
+          import ftplib
+          import hashlib
+          import io
+          import os
+          import ssl
+          import sys
+          from pathlib import Path, PurePosixPath
+
+          stage = "Validating file"
+          ftp = None
+
+          try:
+              raw = os.environ["SITE_FILE"]
+              relative = PurePosixPath(raw)
+              if (
+                  not raw
+                  or relative.is_absolute()
+                  or "\\" in raw
+                  or any(ord(c) < 32 for c in raw)
+                  or any(
+                      part.startswith(".")
+                      for part in relative.parts
+                  )
+              ):
+                  raise ValueError("Invalid or hidden file path")
+
+              root = Path.cwd().resolve()
+              local = root.joinpath(*relative.parts)
+              if any(
+                  root.joinpath(*relative.parts[:i]).is_symlink()
+                  for i in range(1, len(relative.parts) + 1)
+              ):
+                  raise ValueError("Symbolic links are not allowed")
+              local.resolve().relative_to(root)
+              if not local.is_file():
+                  raise FileNotFoundError("Local file not found")
+
+              data = local.read_bytes()
+              if len(data) > 50 * 1024 * 1024:
+                  raise ValueError("File exceeds 50 MiB limit")
+
+              print("File:", relative.as_posix())
+              print("Bytes:", len(data))
+              print("SHA256:", hashlib.sha256(data).hexdigest())
+
+              if os.environ["DO_PUBLISH"] != "true":
+                  print("PREVIEW ONLY: No connection or upload.")
+                  sys.exit(0)
+
+              stage = "Connecting with TLS"
+              print(stage)
+              ftp = ftplib.FTP_TLS(
+                  context=ssl.create_default_context(),
+                  timeout=30,
+              )
+              ftp.connect(os.environ["FTP_SERVER"].strip(), 21)
+              ftp.auth()
+
+              stage = "Logging in"
+              print(stage)
+              ftp.login(
+                  os.environ["FTP_USERNAME"],
+                  os.environ["FTP_PASSWORD"],
+              )
+              ftp.prot_p()
+              ftp.set_pasv(True)
+
+              stage = "Opening destination directory"
+              print(stage)
+              ftp.cwd("/www/deryabino.com/")
+              for folder in relative.parts[:-1]:
+                  ftp.cwd(folder)
+
+              stage = "Uploading selected file"
+              print(stage)
+              ftp.storbinary(
+                  "STOR " + relative.name,
+                  io.BytesIO(data),
+              )
+
+              stage = "Verifying uploaded file"
+              print(stage)
+              received = hashlib.sha256()
+              ftp.retrbinary(
+                  "RETR " + relative.name,
+                  received.update,
+              )
+              if received.digest() != hashlib.sha256(data).digest():
+                  raise ValueError("Verification failed")
+
+              print("SUCCESS: File uploaded and verified.")
+              print("No other files were uploaded or deleted.")
+
+          except Exception as exc:
+              print(f"FAILED at stage: {stage}")
+              print(f"Error type: {type(exc).__name__}")
+              sys.exit(1)
+          finally:
+              if ftp is not None:
+                  ftp.close()
+          PY
