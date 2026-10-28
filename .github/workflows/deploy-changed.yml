@@ -1,0 +1,43 @@
+name: Deploy changed files
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "initialize = baseline only; preview = list; deploy = upload"
+        required: true
+        default: preview
+        type: choice
+        options:
+          - initialize
+          - preview
+          - deploy
+
+permissions:
+  contents: read
+
+concurrency:
+  group: reg-ru-deployment
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Get latest main and history
+        uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Deploy changed files
+        env:
+          FTP_SERVER: ${{ secrets.FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
+          FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
+          DEPLOY_ACTION: ${{ github.event_name == 'push' && 'deploy' || inputs.action }}
+        run: python3 -u .github/deploy_changed.py
