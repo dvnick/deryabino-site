@@ -26,7 +26,7 @@ jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 360
     steps:
       - name: Get latest main and history
         uses: actions/checkout@v6
@@ -40,4 +40,5 @@ jobs:
           FTP_USERNAME: ${{ secrets.FTP_USERNAME }}
           FTP_PASSWORD: ${{ secrets.FTP_PASSWORD }}
           DEPLOY_ACTION: ${{ github.event_name == 'push' && 'deploy' || inputs.action }}
+          DEPLOY_MAX_SECONDS: '18000'
         run: python3 -u .github/deploy_changed.py
