@@ -4,6 +4,7 @@ import io
 import json
 import os
 import re
+import socket
 import ssl
 import subprocess
 import sys
@@ -15,6 +16,10 @@ STATE = ".deryabino-deploy-state.json"
 ROOT = Path.cwd().resolve()
 EXCLUDED_NAMES = {"README.md", "LICENSE", "github-deploy-test.txt"}
 EXCLUDED_SUFFIXES = {".py", ".ps1", ".bat", ".cmd", ".sh", ".yml", ".yaml", ".zip", ".7z", ".bak"}
+RETRY_DELAYS = (5, 15, 30, 60)
+
+class BudgetExceeded(Exception):
+    pass
 
 def git(*args):
     return subprocess.check_output(["git", *args], cwd=ROOT)
@@ -79,18 +84,96 @@ def open_destination(ftp, name):
     return p.name
 
 def upload_verified(ftp, path, filename, expected):
-    temporary = ".deryabino-upload-" + hashlib.sha256(
-        filename.encode("utf-8")
-    ).hexdigest() + ".tmp"
+    temporary = ".deryabino-upload-" + hashlib.sha256(filename.encode("utf-8")).hexdigest() + ".tmp"
     with path.open("rb") as stream:
         ftp.storbinary("STOR " + temporary, stream)
     if remote_hash(ftp, temporary) != expected:
         raise ValueError("Temporary file verification failed")
-    # No delete-then-rename fallback: preserve the old page if rename fails.
     ftp.rename(temporary, filename)
 
+def connect():
+    ftp = ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=60)
+    try:
+        ftp.connect(os.environ["FTP_SERVER"].strip(), 21)
+        ftp.auth()
+        ftp.login(os.environ["FTP_USERNAME"], os.environ["FTP_PASSWORD"])
+        ftp.prot_p()
+        ftp.set_pasv(True)
+        ftp.cwd(REMOTE)
+        return ftp
+    except BaseException:
+        ftp.close()
+        raise
+
+def retryable(exc):
+    return isinstance(exc, (TimeoutError, ConnectionError, EOFError,
+                            socket.gaierror, ssl.SSLError, ftplib.error_temp)) and not isinstance(exc, ssl.SSLCertVerificationError)
+
+class Session:
+    def __init__(self, deadline, connector=connect, sleep=time.sleep, clock=time.monotonic):
+        self.ftp = None
+        self.deadline = deadline
+        self.connector = connector
+        self.sleep = sleep
+        self.clock = clock
+
+    def close(self):
+        if self.ftp is not None:
+            try:
+                self.ftp.close()
+            finally:
+                self.ftp = None
+
+    def run(self, label, operation):
+        for attempt in range(5):
+            if self.clock() >= self.deadline:
+                raise BudgetExceeded()
+            try:
+                if self.ftp is None:
+                    self.ftp = self.connector()
+                return operation(self.ftp)
+            except Exception as exc:
+                if not retryable(exc):
+                    raise
+                self.close()
+                print(f"RETRY: stage={label}; attempt={attempt+1}/5; error={type(exc).__name__}", flush=True)
+                if attempt == 4:
+                    raise
+                delay = RETRY_DELAYS[attempt]
+                if self.clock() + delay >= self.deadline:
+                    raise BudgetExceeded() from exc
+                self.sleep(delay)
+
+def read_state(ftp):
+    ftp.cwd(REMOTE)
+    names = {n.rstrip("/").rsplit("/", 1)[-1] for n in ftp.nlst()}
+    if STATE not in names:
+        return None
+    buf = io.BytesIO()
+    def receive(chunk):
+        if buf.tell() + len(chunk) > 8 * 1024 * 1024:
+            raise ValueError("State too large")
+        buf.write(chunk)
+    ftp.retrbinary("RETR " + STATE, receive)
+    return json.loads(buf.getvalue())
+
+def publish_one(ftp, name, path, expected):
+    filename = open_destination(ftp, name)
+    if remote_hash(ftp, filename) == expected:
+        return False
+    upload_verified(ftp, path, filename, expected)
+    return True
+
+def initialize_state(ftp, value):
+    existing = read_state(ftp)
+    if existing is not None:
+        if existing == value:
+            return
+        raise ValueError("State exists; refusing baseline reset")
+    save_state(ftp, value)
+
 def main():
-    ftp = None
+    session = None
     stage = "Preparing"
     started = time.monotonic()
     try:
@@ -101,31 +184,17 @@ def main():
         if not 1 <= budget <= 18000:
             raise ValueError("Invalid deployment time budget")
         head = git("rev-parse", "HEAD").decode().strip()
-        stage = "Connecting with TLS"
-        ftp = ftplib.FTP_TLS(context=ssl.create_default_context(), timeout=60)
-        ftp.connect(os.environ["FTP_SERVER"].strip(), 21)
-        ftp.auth()
-        ftp.login(os.environ["FTP_USERNAME"], os.environ["FTP_PASSWORD"])
-        ftp.prot_p()
-        ftp.set_pasv(True)
-        ftp.cwd(REMOTE)
-        names = {n.rstrip("/").rsplit("/", 1)[-1] for n in ftp.nlst()}
+        session = Session(started + budget)
         stage = "Reading deployment state"
-        if STATE not in names:
+        state = session.run(stage, read_state)
+        if state is None:
             if action != "initialize":
                 raise ValueError("No deployment state; refusing automatic baseline reset")
-            save_state(ftp, {"version": 1, "commit": head, "pending": []})
+            session.run("Initializing", lambda ftp: initialize_state(ftp, {"version": 1, "commit": head, "pending": []}))
             print("INITIALIZED: Baseline recorded; site files not compared or uploaded.", flush=True)
             return 0
         if action == "initialize":
             raise ValueError("State exists; refusing baseline reset")
-        buf = io.BytesIO()
-        def receive(chunk):
-            if buf.tell() + len(chunk) > 8 * 1024 * 1024:
-                raise ValueError("State too large")
-            buf.write(chunk)
-        ftp.retrbinary("RETR " + STATE, receive)
-        state = json.loads(buf.getvalue())
         base = state.get("commit")
         if (state.get("version") != 1 or not isinstance(base, str)
                 or not re.fullmatch(r"[0-9a-f]{40}", base)):
@@ -161,39 +230,35 @@ def main():
             return 0
         if selected:
             stage = "Recording pending batch"
-            save_state(ftp, {"version": 1, "commit": base, "pending": [n for n, _ in selected]})
+            session.run(stage, lambda ftp: save_state(ftp, {"version": 1, "commit": base, "pending": [n for n, _ in selected]}))
         uploaded = skipped = 0
         for number, (name, path) in enumerate(selected, 1):
-            if time.monotonic() - started >= budget:
-                print("PAUSED: Time budget reached; batch remains pending. Run deploy again.", flush=True)
-                print(f"Uploaded: {uploaded}; identical: {skipped}; total: {len(selected)}", flush=True)
-                return 75
-            stage = "Checking destination: " + name
-            elapsed = time.monotonic() - started
-            print(f"CHECK [{number}/{len(selected)} | {100*number/len(selected):.1f}% | {elapsed:.0f}s]: {name}", flush=True)
-            filename = open_destination(ftp, name)
+            stage = "Publishing: " + name
+            print(f"CHECK [{number}/{len(selected)} | {time.monotonic()-started:.0f}s]: {name}", flush=True)
             expected = hash_file(path)
-            if remote_hash(ftp, filename) == expected:
+            saved = session.run(stage, lambda ftp: publish_one(ftp, name, path, expected))
+            if saved:
+                uploaded += 1
+                print(f"SAVED: uploaded={uploaded}; identical={skipped}", flush=True)
+            else:
                 skipped += 1
                 print("SKIP: Identical SHA-256; no upload.", flush=True)
-                continue
-            stage = "Uploading and verifying temporary file: " + name
-            upload_verified(ftp, path, filename, expected)
-            uploaded += 1
-            print(f"SAVED: uploaded={uploaded}; identical={skipped}", flush=True)
         stage = "Recording successful deployment"
-        save_state(ftp, {"version": 1, "commit": head, "pending": []})
+        session.run(stage, lambda ftp: save_state(ftp, {"version": 1, "commit": head, "pending": []}))
         print(f"SUCCESS: uploaded={uploaded}; identical={skipped}; total={len(selected)}", flush=True)
         print("No site files were deleted.", flush=True)
         return 0
+    except BudgetExceeded:
+        print("PAUSED: Time budget reached; run deploy again. No automatic baseline reset.", flush=True)
+        return 75
     except Exception as exc:
         print("FAILED at stage:", stage, flush=True)
         print("Error type:", type(exc).__name__, flush=True)
         print("No automatic baseline reset. Pending batch is retained if recorded.", flush=True)
         return 1
     finally:
-        if ftp is not None:
-            ftp.close()
+        if session is not None:
+            session.close()
 
 if __name__ == "__main__":
     sys.exit(main())
