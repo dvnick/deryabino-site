@@ -29,7 +29,7 @@ def allowed(name):
     if (not name or p.is_absolute() or "\\" in name
             or any(ord(c) < 32 for c in name) or ".." in p.parts):
         raise ValueError("Invalid path")
-    if any(part.startswith(".") for part in p.parts):
+    if name != ".htaccess" and any(part.startswith(".") for part in p.parts):
         return False
     return (p.name not in EXCLUDED_NAMES
             and p.suffix.lower() not in EXCLUDED_SUFFIXES
@@ -207,6 +207,8 @@ def main():
         raw = git("diff", "--no-renames", "--name-only", "--diff-filter=ACMT", "-z", base, head, "--")
         changed = {os.fsdecode(n) for n in raw.split(b"\0") if n}
         tracked = {os.fsdecode(n) for n in git("ls-files", "-z").split(b"\0") if n}
+        if ".htaccess" in tracked:
+            changed.add(".htaccess")
         selected = []
         for name in sorted(changed | set(pending)):
             if not allowed(name) or name not in tracked:
