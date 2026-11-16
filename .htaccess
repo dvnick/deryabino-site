@@ -1,1 +1,2 @@
+RedirectMatch 301 ^/deryabino\.htm$ https://deryabino.com/
 ErrorDocument 404 /404.htm
