@@ -57,20 +57,6 @@ border=0 height=31 width=88
 alt="Рейтинг@Mail.ru"/></a><!--/LOGO-->
 </noindex>
 <? include ($_SERVER['DOCUMENT_ROOT'] . '/adv/banner_bottom_ts.php'); ?>
-<?php
-include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
-$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
-$o['charset']='windows-1251';
-$client_lnk = new MLClient($o);
-echo $client_lnk->build_links();
-?>
-<?php
-include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
-$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
-$o['charset']='windows-1251';
-$client_lnk = new MLClient($o);
-echo $client_lnk->build_links();
-?>
 </body>
 </html>
 

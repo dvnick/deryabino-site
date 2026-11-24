@@ -121,13 +121,6 @@ include '../tab_lenses_blue.htm';
 <p>фото: <a href="mailto:vladimir@deryabin.org">vladimir@deryabin.org</a> </p>
 <p><a href="/">вернуться на главную страничку </a></p>
 <? include ($_SERVER['DOCUMENT_ROOT'] . '/adv/banner_bottom_ts.php'); ?>
-<?php
-include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
-$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
-$o['charset']='windows-1251';
-$client_lnk = new MLClient($o);
-echo $client_lnk->build_links();
-?>
 </body>
 </html>
 

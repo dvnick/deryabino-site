@@ -61,12 +61,5 @@
 <embed src="msk-astrahan.swf" quality="high" bgcolor="#cccccc" width="1800" height="1640" name="msk-astrahan" align="middle" allowScriptAccess="sameDomain" type="application/x-shockwave-flash" pluginspage="http://www.macromedia.com/go/getflashplayer" />
 </object>
 <? include ($_SERVER['DOCUMENT_ROOT'] . '/adv/banner_bottom_ts.php'); ?>
-<?php
-include_once($_SERVER['DOCUMENT_ROOT'].'/putslinkshere/mainlink.php'); 
-$o['USERNAME'] = 'C467A8A178719D5BB827605C7B7EAB2D';
-$o['charset']='windows-1251';
-$client_lnk = new MLClient($o);
-echo $client_lnk->build_links();
-?>
 </body>
 </html>
