@@ -1,0 +1,15 @@
+# Default: let Git normalize text files to LF in the repository
+* text=auto
+
+# Binary assets: never touch line endings
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.png binary
+*.ico binary
+*.swf binary
+*.tar binary
+*.zip binary
+*.7z binary
+*.doc binary
+*.pdf binary

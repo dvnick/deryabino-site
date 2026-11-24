@@ -1,0 +1,11 @@
+# Link-audit artifacts (local only, never deploy)
+link_issues.csv
+live_link_audit*/
+
+# Office lock files and temp files
+~$*
+*.tmp
+
+# OS noise
+Thumbs.db
+desktop.ini
