@@ -1,7 +1,7 @@
 <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
 <html>
 <head>
-<meta http-equiv="Content-Type" Content="text/html; Charset=Windows-1251">
+<meta http-equiv="Content-Type" Content="text/html; charset=utf-8">
 <meta name='yandex-verification' content='4bc0151c25528cdb' />
 <link rel="shortcut icon" href="/favicon.ico?v=2" type="image/x-icon">                        
 <link rel="icon" href="/favicon.ico?v=2" type="image/x-icon">
@@ -21,7 +21,7 @@
 
 	    jq_144('#block-newID').on('submit', '.our_form', function() {
 
-	// block-newID - идентификатор отслеживаемой формы
+	// block-newID - РёРґРµРЅС‚РёС„РёРєР°С‚РѕСЂ РѕС‚СЃР»РµР¶РёРІР°РµРјРѕР№ С„РѕСЂРјС‹
 
 	 
 
@@ -32,15 +32,15 @@
 	            if (!window.frames.lp_form_target.data_json ||
 	                (window.frames.lp_form_target.data_json.length == 0)) {
 	                ga('send', 'event', 'lead_form', 'action_submit');
-	                // lead_form - категория ранее созданной цели
-	                // action_submit - действие цели
-	                // параметры 'send' и 'event' оставляем неизменными
+	                // lead_form - РєР°С‚РµРіРѕСЂРёСЏ СЂР°РЅРµРµ СЃРѕР·РґР°РЅРЅРѕР№ С†РµР»Рё
+	                // action_submit - РґРµР№СЃС‚РІРёРµ С†РµР»Рё
+	                // РїР°СЂР°РјРµС‚СЂС‹ 'send' Рё 'event' РѕСЃС‚Р°РІР»СЏРµРј РЅРµРёР·РјРµРЅРЅС‹РјРё
 	            }
 	 
 	            timerName = setInterval(function() {
 	                if (jq_144('#form_submit_message').css('display') == 'block') {
 	                    clearInterval(timerName255);
-	// в timerName255 замените 255 на ID отслеживаемой формы
+	// РІ timerName255 Р·Р°РјРµРЅРёС‚Рµ 255 РЅР° ID РѕС‚СЃР»РµР¶РёРІР°РµРјРѕР№ С„РѕСЂРјС‹
 	                }
 	            }, 100);
 	        });

@@ -1,5 +1,6 @@
 <html>
 <head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 <title>hrams</title>
 </head>
 <body>
@@ -29,10 +30,10 @@ mysql_free_result( $result );
 function expand(id)
 {
  z=document.getElementById('IDExp1').value;
- x="  Свернуть все   ";
+ x="  тАШ╤Ю╥Р╨░┬н╨│╨▓╨╝ ╤Ю╨▒╥Р   ";
  if (z==x)
   {
-   document.getElementById('IDExp1').value="Развернуть все";
+   document.getElementById('IDExp1').value="╤Т┬а┬з╤Ю╥Р╨░┬н╨│╨▓╨╝ ╤Ю╨▒╥Р";
    idAll=1;
   }
  else
@@ -65,12 +66,12 @@ function ClickBrunch (id, idAll)
             tr=tr.nextSibling;
    break;
    case 1:
-    // Развернуть все
+    // ╤Т┬а┬з╤Ю╥Р╨░┬н╨│╨▓╨╝ ╤Ю╨▒╥Р
      tr.nextSibling.className='';
             tr=tr.nextSibling;
    break;
    case 2:
-    // Свернуть все
+    // тАШ╤Ю╥Р╨░┬н╨│╨▓╨╝ ╤Ю╨▒╥Р
      tr.nextSibling.className='on';
             tr=tr.nextSibling;
    break;
@@ -82,14 +83,14 @@ tr=x.parentNode;
  if (tr.nextSibling.className == "")
   {
          document.getElementById('timg'+k2).src="../img/m_down.gif";
-         document.getElementById('timg'+k2).alt="Развернуть";
- document.getElementById('timg'+k2).title="Развернуть";
+         document.getElementById('timg'+k2).alt="╤Т┬а┬з╤Ю╥Р╨░┬н╨│╨▓╨╝";
+ document.getElementById('timg'+k2).title="╤Т┬а┬з╤Ю╥Р╨░┬н╨│╨▓╨╝";
 }
  else
   {
          document.getElementById('timg'+k2).src="../img/m_up.gif";
-         document.getElementById('timg'+k2).alt="Свернуть";
- document.getElementById('timg'+k2).title="Свернуть";
+         document.getElementById('timg'+k2).alt="тАШ╤Ю╥Р╨░┬н╨│╨▓╨╝";
+ document.getElementById('timg'+k2).title="тАШ╤Ю╥Р╨░┬н╨│╨▓╨╝";
   }
  }
 }
@@ -97,9 +98,9 @@ tr=x.parentNode;
 
 <td width=35% align=left>
         <A href="javascript:ClickBrunch(0, 0)" ><IMG img src="../img/m_down.gif"
-title="Развернуть " alt="Развернуть"                            name="timng0" id="timg0" width=9
+title="╤Т┬а┬з╤Ю╥Р╨░┬н╨│╨▓╨╝ " alt="╤Т┬а┬з╤Ю╥Р╨░┬н╨│╨▓╨╝"                            name="timng0" id="timg0" width=9
 height=9 hspace=5 border=0 align=middle></A>
-        <a href='../hrams/regions/astrahan.htm'><b>Архангельская область</b></a>
+        <a href='../hrams/regions/astrahan.htm'><b>╨В╨░╨╡┬а┬н╨И╥Р┬л╨╝╨▒╨Д┬а╨┐ ┬о╨О┬л┬а╨▒╨▓╨╝</b></a>
 </td>
 
 
