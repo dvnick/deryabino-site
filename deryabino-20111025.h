@@ -20,7 +20,7 @@
 </script>
 </noindex>
 
-</head><body bgcolor="#CCCC99" onLoad="MM_preloadImages('http://www.deryabino.ru/pict0074_8.jpg','http://www.deryabino.ru/pict0068_m.jpg','http://www.deryabino.ru/pict0077_m.jpg','http://www.deryabino.ru/pict0071_m.jpg','http://www.deryabino.ru/pict0072_m.jpg','http://www.deryabino.ru/pict0073_m.jpg','http://www.deryabino.ru/pict0063_m.jpg','http://www.deryabino.ru/pict0026_m.jpg','http://www.deryabino.ru/pict0028_m2.jpg')">
+</head><body bgcolor="#CCCC99" onLoad="MM_preloadImages('http://www.deryabino.com/pict0074_8.jpg','http://www.deryabino.com/pict0068_m.jpg','http://www.deryabino.com/pict0077_m.jpg','http://www.deryabino.com/pict0071_m.jpg','http://www.deryabino.com/pict0072_m.jpg','http://www.deryabino.com/pict0073_m.jpg','http://www.deryabino.com/pict0063_m.jpg','http://www.deryabino.com/pict0026_m.jpg','http://www.deryabino.com/pict0028_m2.jpg')">
 <noindex>
 <a href="http://top100.rambler.ru/top100/"><img
 src="http://counter.rambler.ru/top100.cnt?453996" alt="Rambler's Top100" width=1 height=1
@@ -55,14 +55,14 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
       <td height="46" width="142"> 
         <div align="center">
           <p><a href="1998/deryabin_yu_s.htm">Юрий Степанович Дерябин</a></p>
-          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/1998/deryabino1998.htm">село 
+          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/1998/deryabino1998.htm">село 
             Дерябино в 1998 году</a></font></p>
         </div>
       </td>
       <td height="46" width="127"> 
         <div align="center"> 
-          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/verhoturie.htm">Верхотурье</a></font></p>
-          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/merkushino.htm">Меркушино</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/verhoturie.htm">Верхотурье</a></font></p>
+          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/merkushino.htm">Меркушино</a></font></p>
         </div>
       </td>
       <td height="46" width="166"> 
@@ -75,9 +75,9 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
       </td>
       <td height="46" width="138"> 
         <div align="center">
-          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/house.htm">дом 
+          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/house.htm">дом 
             в Дерябино</a></font></p>
-          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/way.htm">дорога 
+          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/way.htm">дорога 
             в Дерябино</a></font></p>
           <p><font face="Times New Roman, Times, serif"><a href="way_deryabino/way_deryabino.html">село 
             Дерябино на карте Свердловской области</a></font></p>
@@ -85,20 +85,20 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
       </td>
       <td height="46" width="143">
         <div align="center">
-          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/AKyrie/AKyrie_Rus.htm">Вселенская 
+          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/AKyrie/AKyrie_Rus.htm">Вселенская 
             механика</a></font></p>
-          <p><a href="http://www.deryabino.ru/AKyrie/AKyrie_Engl.htm">Universal 
+          <p><a href="http://www.deryabino.com/AKyrie/AKyrie_Engl.htm">Universal 
             Mechanics</a></p>
           </div>
       </td>
     </tr>
     <tr> 
       <td height="46" width="142"> 
-        <div align="center"><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/hrams_mo/mo_karta/mo_regions.html">Храмы 
+        <div align="center"><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/hrams_mo/mo_karta/mo_regions.html">Храмы 
           на карте Подмосковья</a></font></div>
       </td>
       <td height="46" width="127"> 
-        <div align="center"><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/hrams_mo/hrams_mo.htm">Храмы 
+        <div align="center"><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/hrams_mo/hrams_mo.htm">Храмы 
           Подмосковья </a></font></div>
       </td>
       <td height="46" width="166"> 
@@ -109,7 +109,7 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
           Москвы</a></font></div>
       </td>
       <td height="46" width="143"> 
-        <div align="center"><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/1998/deryabino1998.htm"> 
+        <div align="center"><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/1998/deryabino1998.htm"> 
           </a></font>
           <p><font face="Times New Roman, Times, serif"><a href="oka_karta/oka.html">Храмы 
             на Оке </a></font></p>
@@ -121,9 +121,9 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
     <tr> 
       <td height="47" width="142"> 
         <div align="center">
-          <p><a href="http://www.deryabino.ru/N-Peredelkino/N-Peredelkino.htm">Ново-Переделкино 
+          <p><a href="http://www.deryabino.com/N-Peredelkino/N-Peredelkino.htm">Ново-Переделкино 
             летом</a></p>
-          <p><a href="http://www.deryabino.ru/N-Peredelkino/Zima/N-Peredelkino-Zima.htm">Ново-Переделкино 
+          <p><a href="http://www.deryabino.com/N-Peredelkino/Zima/N-Peredelkino-Zima.htm">Ново-Переделкино 
             зимой </a> </p>
         </div>
       </td>
@@ -133,7 +133,7 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
             - 2008</a></font></p>
           <p><font face="Times New Roman, Times, serif"><a href="flowers/VDNH/2009/flowers-2009-01.htm">Цветы 
             - 2009</a></font></p>
-          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.ru/flowers/VDNH/2011/flowers-2011-01.htm">Цветы 
+          <p><font face="Times New Roman, Times, serif"><a href="http://www.deryabino.com/flowers/VDNH/2011/flowers-2011-01.htm">Цветы 
             - 2011</a> </font></p>
           </div>
       </td>
@@ -146,7 +146,7 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
       </td>
       <td height="47" width="143"> 
         <div align="center"> 
-          <p><a href="http://www.deryabino.ru/Alpes/Lindau.htm">Альпы и Бавария</a></p>
+          <p><a href="http://www.deryabino.com/Alpes/Lindau.htm">Альпы и Бавария</a></p>
           <p><a href="Germany/Berlin/Berlin.htm">Берлин</a></p>
           <p> <a href="Germany/Magdeburg/Magdeburg.htm">Магдебург</a></p>
         </div>
@@ -176,7 +176,7 @@ if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
             из цветов и растений &quot;ОБРАЗЦЫ РОДНОЙ ПРИРОДЫ&quot;</a></font></p>
           <p align="center"><font color="#000000"><a href="flowers/efdesign-2009/efdesign-2009.htm">на 
             Выставке &quot;ЦВЕТЫ-2009&quot;</a></font></p>
-          <p align="center"><a href="http://www.deryabino.ru/flowers/VDNH/2011/flowers-2011-01.htm">18-я 
+          <p align="center"><a href="http://www.deryabino.com/flowers/VDNH/2011/flowers-2011-01.htm">18-я 
             Международная выставка цветов, растений, оборудования и материалов 
             для декоративного садоводства и цветочного бизнеса - "ЦВЕТЫ-2011"</a> 
           </p>
@@ -210,7 +210,7 @@ include 'tab_lenses.htm';
   <tr> 
     <td height="241" width="404"><font face="Courier New, Courier, mono"><i><font size="2">Вид 
       села с правого берега реки Тура</font></i></font></td>
-    <td height="241" align="center" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80001.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image1','','http://www.deryabino.ru/pict0029_m.jpg',0)"><img name="Image1" border="0" src="http://www.deryabino.ru/deryabino32001.jpg" width="311" height="239"></a> 
+    <td height="241" align="center" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80001.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image1','','http://www.deryabino.com/pict0029_m.jpg',0)"><img name="Image1" border="0" src="http://www.deryabino.com/deryabino32001.jpg" width="311" height="239"></a> 
     </td>
   </tr>
   <tr> 
@@ -218,12 +218,12 @@ include 'tab_lenses.htm';
       <div align="left"><font face="Courier New, Courier, mono"><i><font size="2">Центральная 
         часть села</font></i></font></div>
     </td>
-    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80002.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image2','','http://www.deryabino.ru/pict0074_8.jpg',1)"><img name="Image2" border="0" src="http://www.deryabino.ru/deryabino32002.jpg" width="320" height="240"></a></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80002.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image2','','http://www.deryabino.com/pict0074_8.jpg',1)"><img name="Image2" border="0" src="http://www.deryabino.com/deryabino32002.jpg" width="320" height="240"></a></td>
   </tr>
   <tr> 
     <td width="404" height="241"><font face="Courier New, Courier, mono"><i><font size="2">Вид 
       на село со стороны кладбища</font></i></font></td>
-    <td align="center" height="240" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80003.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image3','','http://www.deryabino.ru/pict0068_m.jpg',1)"><img name="Image3" border="0" src="http://www.deryabino.ru/deryabino32003.jpg" width="320" height="240"></a></td>
+    <td align="center" height="240" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80003.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image3','','http://www.deryabino.com/pict0068_m.jpg',1)"><img name="Image3" border="0" src="http://www.deryabino.com/deryabino32003.jpg" width="320" height="240"></a></td>
   </tr>
 </noindex>
   <tr> 
@@ -238,7 +238,7 @@ include 'tab_lenses.htm';
         что до 1794г. в селе была деревянная церковь, построенная ранее 1735г.</font></i></font></p>
     </td>
 <noindex>
-    <td align="center" height="286" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80004.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image4','','http://www.deryabino.ru/pict0077_m.jpg',1)"><img name="Image4" border="0" src="http://www.deryabino.ru/deryabino32004.jpg" width="320" height="240"></a></td>
+    <td align="center" height="286" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80004.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image4','','http://www.deryabino.com/pict0077_m.jpg',1)"><img name="Image4" border="0" src="http://www.deryabino.com/deryabino32004.jpg" width="320" height="240"></a></td>
 </noindex>
   </tr>
 <noindex>
@@ -246,29 +246,29 @@ include 'tab_lenses.htm';
     <td width="404"><font size="2" face="Courier New, Courier, mono"><i>Современное 
       внутреннее убранство</i></font> <font face="Courier New, Courier, mono"><i><font size="2">Христорождественской 
       церкви </font></i></font></td>
-    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80005.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','http://www.deryabino.ru/pict0071_m.jpg',1)"><img name="Image5" border="0" src="http://www.deryabino.ru/deryabino32005.jpg" width="320" height="240"></a></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80005.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image5','','http://www.deryabino.com/pict0071_m.jpg',1)"><img name="Image5" border="0" src="http://www.deryabino.com/deryabino32005.jpg" width="320" height="240"></a></td>
   </tr>
   <tr> 
     <td width="404" height="214"><i><font size="2" face="Courier New, Courier, mono">Сохранившаяся 
       настенная роспись </font><font face="Courier New, Courier, mono"><i><font size="2">Христорождественской 
       церкви</font></i></font></i></td>
-    <td width="160" height="214" align="center" valign="top" background="http://www.deryabino.ru/pict0072_m.jpg"><a href="http://www.deryabino.ru/deryabino80006.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','http://www.deryabino.ru/pict0072_m.jpg',1)"><img name="Image6" border="0" src="http://www.deryabino.ru/deryabino32006.jpg" width="160" height="213"></a></td>
-    <td width="160" height="214" align="center" valign="top" background="http://www.deryabino.ru/pict0073_m.jpg"><a href="http://www.deryabino.ru/deryabino80007.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image7','','http://www.deryabino.ru/pict0073_m.jpg',1)"><img name="Image7" border="0" src="http://www.deryabino.ru/deryabino32007.jpg" width="160" height="213"></a></td>
+    <td width="160" height="214" align="center" valign="top" background="http://www.deryabino.com/pict0072_m.jpg"><a href="http://www.deryabino.com/deryabino80006.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image6','','http://www.deryabino.com/pict0072_m.jpg',1)"><img name="Image6" border="0" src="http://www.deryabino.com/deryabino32006.jpg" width="160" height="213"></a></td>
+    <td width="160" height="214" align="center" valign="top" background="http://www.deryabino.com/pict0073_m.jpg"><a href="http://www.deryabino.com/deryabino80007.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image7','','http://www.deryabino.com/pict0073_m.jpg',1)"><img name="Image7" border="0" src="http://www.deryabino.com/deryabino32007.jpg" width="160" height="213"></a></td>
   </tr>
   <tr> 
     <td width="404"><i><font size="2" face="Courier New, Courier, mono">Братская 
       могила на сельском кладбище</font></i></td>
-    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80008.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','http://www.deryabino.ru/pict0063_m.jpg',1)"><img name="Image8" border="0" src="http://www.deryabino.ru/deryabino32008.jpg" width="320" height="240"></a></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80008.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image8','','http://www.deryabino.com/pict0063_m.jpg',1)"><img name="Image8" border="0" src="http://www.deryabino.com/deryabino32008.jpg" width="320" height="240"></a></td>
   </tr>
   <tr> 
     <td width="404"><i><font face="Courier New, Courier, mono" size="2">Пруд в 
       селе</font></i></td>
-    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80009.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image9','','http://www.deryabino.ru/pict0026_m.jpg',1)"><img name="Image9" border="0" src="http://www.deryabino.ru/deryabino32009.jpg" width="320" height="240"></a></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80009.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image9','','http://www.deryabino.com/pict0026_m.jpg',1)"><img name="Image9" border="0" src="http://www.deryabino.com/deryabino32009.jpg" width="320" height="240"></a></td>
   </tr>
   <tr> 
     <td width="404"><i><font face="Courier New, Courier, mono" size="2">Правый 
       берег реки Тура</font></i></td>
-    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.ru/deryabino80010.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image10','','http://www.deryabino.ru/pict0028_m2.jpg',1)"><img name="Image10" border="0" src="http://www.deryabino.ru/deryabino32010.jpg" width="320" height="240"></a></td>
+    <td height="240" align="center" valign="top" colspan="2"><a href="http://www.deryabino.com/deryabino80010.jpg" onMouseOut="MM_swapImgRestore()" onMouseOver="MM_swapImage('Image10','','http://www.deryabino.com/pict0028_m2.jpg',1)"><img name="Image10" border="0" src="http://www.deryabino.com/deryabino32010.jpg" width="320" height="240"></a></td>
   </tr>
 </noindex>
 </table>
