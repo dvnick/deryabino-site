@@ -28,6 +28,17 @@ pre {
   max-width: 100%;
 }
 
+/* --- Заголовок H1 (SEO): скромный вид, вписывается в старый дизайн --- */
+
+h1 {
+  font-size: 1.35em;
+  line-height: 1.3;
+  font-weight: bold;
+  text-align: center;
+  margin: 10px 6px;
+  padding: 0;
+}
+
 /* --- Мобильные устройства (до 768px) --- */
 
 @media (max-width: 768px) {
