@@ -43,7 +43,7 @@ src="http://top.list.ru/counter?js=na;id=697212"
 height=1 width=1 alt=""/></noscript><script language="JavaScript" type="text/javascript"><!--
 if(11<js)d.write('--'+'>')//--></script><!--/COUNTER-->
 </noindex>
-<p align="right">vladimir@deryabin.org</p>
+<p align="right">dvnick@mail.ru</p>
 <noindex>
 <p> <a href="http://space-horizon.ru"><img border="0" src="space-horizon.gif"></a> 
 </noindex> <p>
@@ -272,7 +272,7 @@ include 'tab_lenses.htm';
   </tr>
 </noindex>
 </table>
-<p><a href="mailto:vladimir@deryabin.org">vladimir@deryabin.org</a> </p>
+<p><a href="mailto:dvnick@mail.ru">dvnick@mail.ru</a> </p>
 <p>&nbsp;</p>
 <? include ($_SERVER['DOCUMENT_ROOT'] . '/adv/banner_top_ts.php'); ?>
 <p>&nbsp;</p>
