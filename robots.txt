@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://deryabino.com/sitemap.xml
+Sitemap: https://www.deryabino.com/sitemap.xml

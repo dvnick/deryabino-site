@@ -209,6 +209,8 @@ def main():
         tracked = {os.fsdecode(n) for n in git("ls-files", "-z").split(b"\0") if n}
         if ".htaccess" in tracked:
             changed.add(".htaccess")
+        if "sitemap.xml" in tracked:
+            changed.add("sitemap.xml")
         selected = []
         for name in sorted(changed | set(pending)):
             if not allowed(name) or name not in tracked:

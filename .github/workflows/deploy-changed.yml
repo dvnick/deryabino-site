@@ -34,6 +34,8 @@ jobs:
           ref: main
           fetch-depth: 0
           persist-credentials: false
+      - name: Regenerate sitemap
+        run: python3 .github/generate_sitemap.py
       - name: Deploy changed files
         env:
           FTP_SERVER: ${{ secrets.FTP_SERVER }}
