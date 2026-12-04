@@ -14,7 +14,7 @@ BASE = "https://www.deryabino.com/"
 OUT = os.path.join(ROOT, "sitemap.xml")
 
 EXCLUDED_NAMES = {"README.md", "LICENSE", "github-deploy-test.txt", "404.htm",
-                ".htaccess"}
+                ".htaccess", "yandex_0c5984bf455e842c.html"}
 EXCLUDED_SUFFIXES = {".py", ".ps1", ".bat", ".cmd", ".sh", ".yml", ".yaml",
                      ".zip", ".7z", ".bak", ".tar", ".jpg", ".jpeg", ".gif",
                      ".png", ".ico", ".css", ".xml", ".txt", ".doc", ".h",
