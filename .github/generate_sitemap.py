@@ -1,4 +1,4 @@
-"""Regenerate sitemap.xml from tracked files and their last commit dates.
+"""Regenerate sitemap.xml from tracked indexable files and their last commit dates.
 
 Runs in the GitHub Actions deploy workflow after checkout. Output is
 deterministic (dates only) so the committed copy stays meaningful.
@@ -19,6 +19,7 @@ EXCLUDED_SUFFIXES = {".py", ".ps1", ".bat", ".cmd", ".sh", ".yml", ".yaml",
                      ".zip", ".7z", ".bak", ".tar", ".jpg", ".jpeg", ".gif",
                      ".png", ".ico", ".css", ".xml", ".txt", ".doc", ".h",
                      ".js", ".csv", ".patch", ".work", ".old", ".swf"}
+INDEXABLE_SUFFIXES = {".htm", ".html", ".pdf"}
 
 
 def allowed(name):
@@ -28,6 +29,10 @@ def allowed(name):
     if name != ".htaccess" and any(part.startswith(".") for part in p.parts):
         return False
     if p.name in EXCLUDED_NAMES or p.suffix.lower() in EXCLUDED_SUFFIXES:
+        return False
+    if p.suffix.lower() not in INDEXABLE_SUFFIXES:
+        return False
+    if p.parts[0] == "test":
         return False
     if ".old" in p.name.lower() or p.name.lower().endswith(("-html", "-old")):
         return False
